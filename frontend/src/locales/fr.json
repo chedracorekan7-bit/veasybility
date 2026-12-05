@@ -22,13 +22,14 @@
     "contact": "Contact"
   },
   "home": {
-    "hero_line1": "AMÉLIORER VOTRE VISIBILITÉ.",
-    "hero_line2": "RENFORCER VOTRE CRÉDIBILITÉ.",
-    "hero_desc": "Nous travaillons avec les marques et entreprises dans le but de délivrer des expériences digitales qui inspirent confiance, dégagent de l'émotion et créent une réelle valeur perçue.",
-    "cta_start": "Démarrer un projet",
+    "hero_line1": "ATTIRER,",
+    "hero_line2": "CONVERTIR,",
+    "hero_line3": "FIDÉLISER.",
+    "hero_desc": "Les autres agences vous promettent des likes, des commentaires et des vues qui ne servent à rien ? Nous vous garantissons un retour sur investissement, des résultats prédictibles et mesurables.",
+    "cta_start": "Faire un audit gratuit.",
     "cta_projects": "Voir nos réalisations",
     "about_title": "À propos de Veasybility",
-    "about_text": "Veasybility est une agence digitale premium dédiée à la création d'expériences digitales exceptionnelles. Nous combinons expertise technique, créativité et stratégie pour transformer votre vision en réalité digitale, avec un engagement constant vers l'excellence et l'innovation.",
+    "about_text": "Veasybility est une agence qui offre des services de marketing digital aux petites, moyennes et grandes entreprises qui désirent accélérer leur croissance et dominer leur marché. Fondée pour les entrepreneurs qui désirent avoir le moins de stress possible, obtenir des résultats concrets et voir l'évolution de leur système d'acquisition en temps réel. Si votre objectif est d'agrandir votre part de marché en un temps record et d'atteindre de meilleure performance alors nous sommes la meilleure option dont vous disposez. ",
     "specialties_title": "Nos Spécialités.",
     "specialties_desc": "Une expertise complète pour répondre à tous vos besoins digitaux et accroître vos performances.",
     "spec_dev": "Développement Web & Mobile",
@@ -73,15 +74,15 @@
   },
   "about": {
     "hero_title": "Qui Sommes Nous?",
-    "hero_desc": "Veasybility est bien plus qu'une agence digitale. Nous sommes des visionnaires passionnés par la création d'expériences digitales hors du commun qui transforment les marques et entreprises et inspirent les utilisateurs.",
+    "hero_desc": "Veasybility est bien plus qu'une agence digitale. Nous sommes des visionnaires passionnés par la mise en place de solutions digitales stratégiques qui visent à accélérer la croissance de votre entreprise.",
     "hero_cta": "Découvrir",
     "history_title": "Notre Histoire",
-    "history_text": "Veasybility est né d’une passion de plusieurs professionnels du digital pour la création d’expériences web exceptionnelles. Accompagner les entreprises à améliorer leurs performances en mettant à leur disposition les outils technologiques et stratégiques est notre raison d’exister. Chaque projet est pour nous une opportunité de repousser les limites de la créativité et de l’innovation.",
+    "history_text": "Votre entreprise mérite mieux que de passer inaperçue et vous méritez mieux que toutes ces journées que vous passez à vous demander quand est-ce que votre prochain client franchira la porte. Grâce à notre approche Data-driven nous garantissons de meilleures performances à votre entreprise en mettant en place des stratégies d'acquisition client et de conversion qui ont déjà fait leurs preuves.",
     "values_title": "Nos Valeurs",
     "value1_title": "Excellence",
-    "value1_desc": "Chaque pixel compte. Nous ne livrons que du travail de qualité exceptionnelle qui dépasse les attentes.",
+    "value1_desc": "L'atteinte des objectifs fixés est une obsession pour nous. Nous mettons en oeuvre toute notre expertise afin d'atteindre de meilleurs resultats à la hauteur de vos attentes.",
     "value2_title": "Innovation",
-    "value2_desc": "Nous embrassons la technologie de pointe et explorons constamment de nouvelles approches créatives.",
+    "value2_desc": "Nous embrassons la technologie de pointe et explorons constamment de nouvelles approches créatives et stratégiques.",
     "value3_title": "Intégrité",
     "value3_desc": "Transparence, honnêteté et respect sont les fondations de chaque partenariat avec nos clients.",
     "stat1_label": "Projets Réalisés",
@@ -89,9 +90,9 @@
     "stat3_label": "Satisfaction Client",
     "stat4_label": "Ans d'Expérience",
     "team_title": "L'Équipe", 
-    "cta_title": "Prêt à Transformer Votre Projet?",
-    "cta_desc": "Discutons de votre vision et découvrez comment nous pouvons la transformer en réalité digitale exceptionnelle.",
-    "cta_btn": "Démarrer un Projet"
+    "cta_title": "Prêt à dominer votre marché ?",
+    "cta_desc": "Discutons de votre vision et découvrez comment nous pouvons la rendre plus rentable et performante.",
+    "cta_btn": "Faire un audit gratuit."
   },
   "projects": {
     "title": "Nos",
@@ -108,7 +109,7 @@
     "count_other": "{{count}} projets affichés",
     "empty": "Aucun projet dans cette catégorie pour le moment.",
     "cta_question": "Vous avez un projet en tête ?",
-    "cta_btn": "Démarrons ensemble",
+    "cta_btn": "Faire un audit gratuit.",
     "items": {
       "ecommerce": { "title": "E-commerce Premium", "desc": "Plateforme e-commerce haut de gamme avec système de paiement intégré et tableau de bord marchand." },
       "refonte":   { "title": "Refonte Identité Visuelle", "desc": "Refonte complète de l'identité de marque : logo, charte graphique, guidelines et assets." },
@@ -146,7 +147,7 @@
     "access_project": "Accéder au projet",
     "cta_title": "Un projet similaire en tête ?",
     "cta_desc": "Parlons de vos objectifs et construisons ensemble.",
-    "cta_btn": "Démarrer un projet",
+    "cta_btn": "Faire un audit gratuit.",
     "previous": "Précédent",
     "next": "Suivant",
     "project_label": "Projet"
@@ -154,7 +155,7 @@
   "contact": {
     "title": "Discutons de votre",
     "title_accent": "Projet.",
-    "subtitle": "Notre équipe est prête à transformer vos idées en réalité digitale. Répondons sous 24h.",
+    "subtitle": "Une expertise et une méthodologie rigoureuse à votre service. Nous répondons sous 24h.",
     "contact_us": "Contactez-nous",
     "together_title": "Ensemble, concevons quelque chose d'unique.",
     "together_desc": "Transformons votre vision en un chef-d'oeuvre unique en son genre.",
@@ -190,7 +191,7 @@
     "service_automation": "Automatisation Business"
   },
   "footer": {
-    "desc": "Agence digitale premium spécialisée dans la création de solutions web innovantes, de designs exceptionnels et d'expériences utilisateur mémorables.",
+    "desc": "Agence digitale premium spécialisée dans la création de solutions web innovantes, de designs exceptionnels, de systèmes d'acquisition client efficaces et d'expériences utilisateur mémorables.",
     "services": "Services",
     "agency": "Agence",
     "link_web_dev": "Développement Web",
@@ -204,10 +205,10 @@
     "link_contact": "Contact"
   },
   "team": {
-    "role_web_dev": "Développeur Web",
+    "role_web_dev": "Responsable Marketing",
     "role_designer": "Designer",
     "role_graphiste": "Graphiste",
-    "role_fullstack": "Développeur Full-Stack",
+    "role_fullstack": "Développeur web",
     "role_seo": "Community Manager",
     "role_brand": "Brand Manager",
     "role_content": "Monteur Vidéo & Motion Designer"

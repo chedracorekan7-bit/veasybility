@@ -117,6 +117,7 @@ export default function Home() {
                   lines={[
                     { text: t('home.hero_line1'), pauseAfter: 2000 },
                     { text: t('home.hero_line2'), className: 'text-primary block mt-2 md:mt-3' },
+                    { text: t('home.hero_line3'), className: 'text-white block mt-2 md:mt-3' },
                   ]}
                 />
               </motion.h1>

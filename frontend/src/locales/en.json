@@ -22,13 +22,14 @@
     "contact": "Contact"
   },
   "home": {
-    "hero_line1": "ENHANCE VISIBILITY.",
-    "hero_line2": "BUILD CREDIBILITY.",
-    "hero_desc": "We work with brands and businesses to deliver digital experiences that inspire trust, evoke emotion, and create real perceived value.",
-    "cta_start": "Start a project",
+    "hero_line1": "ATTRACT,",
+    "hero_line2": "CONVERT,",
+    "hero_line3": "AND RETAIN.",
+    "hero_desc": "Other agencies promise you vanity metrics useless likes, comments, and views? We guarantee ROI, along with predictable and measurable results.",
+    "cta_start": "Get a free audit.",
     "cta_projects": "View our work",
     "about_title": "About Veasybility",
-    "about_text": "Veasybility is a premium digital agency dedicated to creating exceptional digital experiences. We combine technical expertise, creativity, and strategy to turn your vision into digital reality, with a constant commitment to excellence and innovation.",
+    "about_text": "Veasybility is a digital marketing agency serving small, medium, and large enterprises looking to accelerate their growth and dominate their market. Founded for entrepreneurs who want minimal stress, tangible results, and real-time visibility into their acquisition system. If your goal is to expand your market share in record time and achieve peak performance, we are your best option.",
     "specialties_title": "Our Specialties.",
     "specialties_desc": "Comprehensive expertise to meet all your digital needs and boost your performance.",
     "spec_dev": "Web & Mobile Development",
@@ -73,15 +74,15 @@
   },
   "about": {
     "hero_title": "Who Are We?",
-    "hero_desc": "Veasybility is more than a digital agency. We are visionaries passionate about creating extraordinary digital experiences that transform brands and businesses and inspire users.",
+    "hero_desc": "Veasybility is much more than a digital agency. We are passionate visionaries dedicated to implementing strategic digital solutions designed to scale your business.",
     "hero_cta": "Discover",
     "history_title": "Our Story",
-    "history_text": "Veasybility was born out of a passion shared by several digital professionals for creating exceptional web experiences. Our purpose is to help companies improve their performance by providing them with the technological and strategic tools they need. For us, every project is an opportunity to push the boundaries of creativity and innovation.",
+    "history_text": "Your business deserves better than going unnoticed, and you deserve better than spending your days wondering when your next client will walk through the door. Through our data-driven approach, we guarantee superior performance for your business by deploying proven client acquisition and conversion strategies.",
     "values_title": "Our Values",
     "value1_title": "Excellence",
-    "value1_desc": "Every pixel matters. We deliver only work of exceptional quality that meets our clients' expectations.",
+    "value1_desc": "Hitting your targets is an obsession for us. We leverage our full expertise to deliver superior results that match your ambitions.",
     "value2_title": "Innovation",
-    "value2_desc": "We embrace cutting-edge technology and constantly explore new creative approaches.",
+    "value2_desc": "We embrace cutting-edge technology and constantly explore new creative and strategic approaches.",
     "value3_title": "Integrity",
     "value3_desc": "Transparency, honesty, and respect are the foundations of every partnership with our clients.",
     "stat1_label": "Projects Completed",
@@ -89,9 +90,9 @@
     "stat3_label": "Client Satisfaction",
     "stat4_label": "Years of Experience",
     "team_title": "Team", 
-    "cta_title": "Ready to Transform Your Project?",
-    "cta_desc": "Let's discuss your vision and discover how we can turn it into an exceptional digital reality.",
-    "cta_btn": "Start a Project"
+    "cta_title": "Ready to scale your business?",
+    "cta_desc": "Let’s discuss your vision and discover how we can make it more profitable and high-performing.",
+    "cta_btn": "Get a free audit."
   },
   "projects": {
     "title": "Our",
@@ -146,7 +147,7 @@
     "access_project": "Access the project",
     "cta_title": "Have a similar project in mind?",
     "cta_desc": "Let's talk about your goals and build together.",
-    "cta_btn": "Start a project",
+    "cta_btn": "Get a free audit.",
     "previous": "Previous",
     "next": "Next",
     "project_label": "Project"
@@ -154,7 +155,7 @@
   "contact": {
     "title": "Let's talk about your",
     "title_accent": "Project.",
-    "subtitle": "Our team is ready to turn your ideas into digital reality. We respond within 24 hours.",
+    "subtitle": "Our team is ready to turn your business into a Profit Making Machine . We respond within 24 hours.",
     "contact_us": "Contact us",
     "together_title": "Together, let's create something unique.",
     "together_desc": "Let's turn your vision into a one-of-a-kind masterpiece.",
@@ -190,7 +191,7 @@
     "service_automation": "Business Automation"
   },
   "footer": {
-    "desc": "Premium digital agency specializing in innovative web solutions, exceptional designs, and memorable user experiences.",
+    "desc": "A premium digital agency specializing in innovative web solutions, exceptional design, high-converting client acquisition systems, and memorable user experiences.",
     "services": "Services",
     "agency": "Agency",
     "link_web_dev": "Web Development",

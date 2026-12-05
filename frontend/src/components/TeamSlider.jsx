@@ -20,9 +20,9 @@ import manu from '../assets/images/projects/manu.avif';
 const MEMBERS = [
   { id: 1, img: bgchado, name: 'Rachade OREKAN',  roleKey: 'team.role_web_dev'   },
   { id: 2, img: bgmv,    name: 'Morvan FIOSSI',   roleKey: 'team.role_designer'  },
-  { id: 3, img: bg3,     name: 'Edson LAWSON',    roleKey: 'team.role_web_dev'   },
+  { id: 3, img: bg3,     name: 'Edson LAWSON',    roleKey: 'team.role_fullstack'   },
   { id: 4, img: bg4,     name: 'Roseline DAKO',   roleKey: 'team.role_graphiste' },
-  { id: 5, img: coachella,    name: 'Jean-Claude TOGNIBO',   roleKey: 'team.role_web_dev'},
+  { id: 5, img: coachella,    name: 'Jean-Claude TOGNIBO',   roleKey: 'team.role_fullstack'},
   { id: 6, img: brunel,     name: 'Brunel KOUKPONOU',   roleKey: 'team.role_content'   },
   { id: 7, img: manu,     name: 'Emmanuel KPOGBEMABOU',   roleKey: 'team.role_seo'   },
 ];
